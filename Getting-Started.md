@@ -2,8 +2,6 @@
 
 After installing Nepal Compliance, open the **Nepal Compliance** workspace. The setup checklist at the top walks through each step below. A step ticks itself once the work is actually done, and it cannot be ticked before that. Progress is shared by everyone on the site.
 
-The checklist is visible to System Managers, Accounts Managers/Users and HR Managers/Users. Dismiss it from the workspace once you no longer need it.
-
 # Accounting
 
 ## BS fiscal year
