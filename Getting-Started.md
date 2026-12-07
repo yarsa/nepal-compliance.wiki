@@ -1,8 +1,6 @@
 # Getting Started
 
-After installing Nepal Compliance, open the **Nepal Compliance** workspace. The setup checklist at the top walks through each step below. A step ticks itself once the work is actually done, and it cannot be ticked before that. Progress is shared by everyone on the site.
-
-# Accounting
+After installing Nepal Compliance, open the **Nepal Compliance** workspace. The setup checklist at the top has five steps, the setup that tax, IRD reports and payroll need. A step ticks itself once the work is actually done, and it cannot be ticked before that. You can **Skip** a step that does not apply to you, or **Dismiss** the checklist for a day. Progress is shared by everyone on the site.
 
 ## BS fiscal year
 
@@ -34,14 +32,28 @@ IRD reports take VAT only from the accounts you configure. A company without a r
 
 The step ticks once every company has both accounts set.
 
+## First sales invoice
+
+Create and submit a **Sales Invoice**. On submit it gets its BS date, the VAT split and the QR code. Its PDF is attached too if **Attach Invoice PDF on Submit** is ticked for the company under **Printing → Print Format by Company**.
+
+The step ticks once any Sales Invoice is submitted.
+
+## Salary structure
+
+Leave types, salary components and income tax slabs for Nepal are created when the app is installed. See [HR and Payroll Compliance](HR-and-Payroll-Compliance) for how they work.
+
+1. Create a **Salary Structure** from the Nepal salary components and submit it.
+2. Assign it to employees with a **Salary Structure Assignment**.
+
+The step ticks once a Salary Structure is submitted. Skip it if you do not run payroll in ERPNext.
+
+# After setup
+
+These are not on the checklist, but most sites need some of them.
+
 ## Customer and supplier PAN
 
-Customer and supplier PANs fill the IRD sales and purchase registers and feed the Party Tax ID check.
-
-1. Open a **Customer** (or Supplier).
-2. Enter the PAN in **Tax ID** and save.
-
-The step ticks once any customer has a Tax ID.
+Enter the PAN in **Tax ID** on each **Customer** and **Supplier**. It fills the IRD sales and purchase registers and feeds the Party Tax ID check.
 
 ## Invoice print format
 
@@ -49,55 +61,16 @@ The step ticks once any customer has a Tax ID.
 2. Choose the **Sales Invoice Print Format**. Use **Print Format by Company** if companies print differently.
 3. Under **Invoice Stamp & Signature**, choose per print format whether submitted invoices carry the company stamp and the signature.
 
-The step ticks once a Sales Invoice print format is chosen.
+## IRD CBMS
 
-## IRD CBMS (optional)
+Only businesses that must send invoices to IRD in real time need this. Open **CBMS Settings**, tick **Send Invoices to IRD CBMS** and enter your IRD credentials. See [CBMS Settings](Nepal-Compliance-Settings#2-cbms-settings).
 
-Only businesses that must send invoices to IRD in real time need this. Everyone else can press **Skip**.
+## IRD registers
 
-1. Open **CBMS Settings**.
-2. Tick **Configure CBMS** and enter your IRD username, password and PAN/VAT.
-3. Save. Submitted sales invoices and returns are then posted to CBMS, and **Sync Failed Invoice** retries any that failed.
+**Sales Register IRD** and **Purchase Register IRD** list invoices in the format IRD asks for and flag problems found by the IRD checks (see [IRD Checks](Nepal-Compliance-Settings#ird-checks-tab)).
 
-See [CBMS Settings](Nepal-Compliance-Settings#2-cbms-settings) for details.
+## Holidays, employees and payroll
 
-## First sales invoice
-
-Create and submit a **Sales Invoice**. On submit it gets its BS date, the VAT split and the QR code, and its PDF is attached.
-
-The step ticks once any Sales Invoice is submitted.
-
-## Sales register (IRD)
-
-Open **Sales Register IRD** from the workspace. It lists invoices in the format IRD asks for and flags problems found by the IRD checks (see [IRD Checks](Nepal-Compliance-Settings#ird-checks-tab)). The Purchase Register IRD works the same way.
-
-# HR and Payroll
-
-Leave types, salary components and income tax slabs for Nepal are created when the app is installed. See [HR and Payroll Compliance](HR-and-Payroll-Compliance) for how they work.
-
-## Holiday list
-
-Add the public holidays your company observes in a **Holiday List**, then set it as the company's default. Leave and payroll use it to count working days.
-
-The step ticks once a Holiday List exists.
-
-## Employee
-
-Create an **Employee** with their PAN and, if they are enrolled, their SSF details.
-
-The step ticks once there is an active employee.
-
-## Salary structure
-
-1. Create a **Salary Structure** from the Nepal salary components and submit it.
-2. Assign it to employees with a **Salary Structure Assignment**.
-
-The step ticks once a Salary Structure is submitted.
-
-## First payroll
-
-1. Create a **Payroll Entry** for a BS month.
-2. Click **Get Employees**, then **Create Salary Slips**.
-3. Review the slips and submit. Income tax and SSF are worked out on each slip.
-
-The step ticks once a Payroll Entry is submitted.
+1. Add your public holidays in a **Holiday List** and set it as the company default.
+2. Create each **Employee** with their PAN and, if enrolled, their SSF details.
+3. Run a **Payroll Entry** for a BS month: **Get Employees**, **Create Salary Slips**, review, then submit. Income tax and SSF are worked out on each slip.
