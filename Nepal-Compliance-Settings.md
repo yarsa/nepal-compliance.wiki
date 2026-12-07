@@ -1,5 +1,7 @@
 # Setup
 
+New here? Follow [Getting Started](Getting-Started) first.
+
 On installing Nepal Compliance app, the system automatically creates three main settings:
 
 - Nepal Compliance Settings  
@@ -10,28 +12,74 @@ On installing Nepal Compliance app, the system automatically creates three main 
 
 # 1. Nepal Compliance Settings
 
-This section manages document submission rules and date configurations.
+The form has six tabs. The **Tools** menu at the top has **Create Tax Templates**, **Recompute Taxable Summary**, **Audit TDS Bases** and **Check Required Fields**.
 
-### Prevent Out of Sequence Doctype Submission
+### General tab
 
-When enabled, the system prevents backdated document submissions that could break invoice numbering order.
-
-#### Configuration Fields
+**Nepali Date**
 
 | Field | Description |
 |-----|-----|
-| Max Backdate Days Allowed | Maximum number of days a document can be backdated |
-| Restricted Doctypes | Doctypes where sequence enforcement is required |
-| Allowed Roles | Roles that can bypass the restriction |
+| Enable Nepali Date | Turns on Nepali (BS) dates for exported reports |
+| Date Format | Preferred date display format |
 
-#### Date Format
+**Backdated Entries**
 
-Users can select their preferred system date display format.
+These rules apply only to the DocTypes listed in Restricted DocTypes. Users with an Allowed Role are exempt.
+
+| Field | Description |
+|-----|-----|
+| Max Backdate Days Allowed | Blocks submitting a document dated more than this many days before today |
+| Prevent Out of Sequence Doctype Submission | Blocks submitting a document dated earlier than one already submitted for the same company |
+| Restricted DocTypes | DocTypes the rules apply to |
+| Allowed Roles | Roles that can bypass the rules |
+
+### Tax tab
+
+| Field | Description |
+|-----|-----|
+| VAT Accounts | Sales and purchase VAT account per company. IRD reports take VAT only from these accounts |
+| Use Legacy Calculation for IRD Reports | Calculates IRD report amounts with the older item-and-total method |
+| Customer TDS Rate | TDS customers withhold when they pay a Sales Invoice |
+| Maximum Short Payment Write Off | Largest amount one Payment Entry may write off as a short payment |
+
+### Purchase tab
+
+| Field | Description |
+|-----|-----|
+| Make Supplier Invoice Date Mandatory | A Purchase Invoice cannot be submitted without the supplier's invoice date |
+| Make Purchase Invoice Attachment Mandatory | A Purchase Invoice cannot be submitted without the supplier's invoice attached |
+| Restrict Duplicate Supplier Bill No | Blocks saving a Purchase Invoice whose supplier bill number is already used |
+| Enable Non-VAT Supplier PAN Automation | Marks eligible Nepal supplier transactions as PAN/abbreviated bills |
+
+### IRD Checks tab
+
+IRD checks flag invoices in the IRD sales and purchase registers. They do not block saving or submitting.
+
+| Section | Checks |
+|-----|-----|
+| Amounts and Numbering | VAT is 13% of the taxable amount, invoice total, Sales Invoice number sequence, credit and debit notes have an original invoice |
+| Party Tax ID | Listed customer and supplier types or groups must have a valid Tax ID; optionally require a supplier Tax ID on every VAT purchase |
+| Purchase Invoice Attachment | Purchase Invoices without a supplier invoice attached, optionally counting sidebar attachments and extra attachment fields |
+
+### Printing tab
+
+| Field | Description |
+|-----|-----|
+| Sales Invoice Print Format | Print format that opens first and is attached to emails |
+| Print Format by Company | Per-company print format override |
+| Print Formats (Invoice Stamp & Signature) | Per print format, whether submitted invoices carry the company stamp and the signature |
+
+### Form Layout tab
+
+| Field | Description |
+|-----|-----|
+| Use Nepal Essentials Tab | Opens invoices, orders and payment entries on a Nepal Essentials tab with the fields that matter for compliance |
+| Extra Fields in Nepal Essentials | Further fields your organization fills in on every document |
 
 #### BS Day Tracking
 
-Tracks Bikram Sambat (BS) days.  
-This is mainly used for features like leave allocation based on the first day of a Nepali month.
+The hidden BS year, month and day fields track the current Bikram Sambat date. They drive features such as leave allocation on the first day of a Nepali month.
 
 ---
 
