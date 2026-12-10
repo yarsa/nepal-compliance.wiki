@@ -29,8 +29,11 @@ IRD reports take VAT only from the accounts you configure. A company without a r
 1. Open **Nepal Compliance Settings** → **Tax** tab.
 2. In **VAT Accounts** add one row per company with its sales and purchase VAT account.
 3. Click **Tools → Create Tax Templates** to create the VAT sales and purchase tax templates.
+4. In the same row pick **Default Sales Tax Template** and **Default Purchase Tax Template**, usually **Nepal VAT 13% (Sales)** and **Nepal VAT 13% (Purchase)**, then **Save**.
 
 The step ticks once every company has both accounts set.
+
+The defaults fill the tax table on new Sales and Purchase Invoices as soon as the company is set. Without them those invoices start with no taxes. Each company has one default per side, so choosing one here clears the default flag on its other templates. A disabled template cannot be the default. A matching ERPNext **Tax Rule** still takes over once the customer or supplier is picked. See ERPNext's [Purchase Taxes and Charges Template](https://docs.frappe.io/erpnext/purchase-taxes-and-charges-template) guide for the template fields.
 
 ## First sales invoice
 
