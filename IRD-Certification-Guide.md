@@ -37,7 +37,7 @@ The **Computer Billing Documents** section lists the documents IRD asks for. Upl
 | 4 | PAN प्रमाणपत्रको प्रतिलिपि (PAN certificate copy) | Your business |
 | 5 | कम्पनी वा फर्म दर्ता प्रमाणपत्र (company or firm registration certificate) | Your business |
 | 6 | कर चुक्ता प्रमाणपत्र (tax clearance certificate) | Your business |
-| 7 | Official software setup file on a pen drive | Software provider |
+| 7 | Official software setup file on a pen drive, and 2 signed copies of the software invoice between the software provider and your business | Software provider and your business |
 | 8 | Tax Invoice / Invoice | Print a submitted test Sales Invoice |
 | 9 | बीजकको Reprint गरिएको प्रति (reprinted invoice) | Print the same invoice again; it shows **Copy # of Original** |
 | 10 | VAT Sales Register / Sales Report | **Sales VAT Register** or **Sales Register IRD** |
@@ -47,7 +47,7 @@ The **Computer Billing Documents** section lists the documents IRD asks for. Upl
 | 14 | रद्द पछि Stock Report (stock after cancellation) | **Stock Balance** again, after the cancellation |
 | 15 | Audit Trail Report | **Audit Trail** report |
 | 16 | CBMS Test Server Materialized View Report | **Materialized Report**, after the test invoices sync to the CBMS test server |
-| 17 | अनुसूची ७ (Schedule 7) | IRD form, filled by you |
+| 17 | अनुसूची ७ (Schedule 7) | Software provider |
 | 18 | Data Backup व्यवस्था (backup arrangement) | Describe your backups; see [Backups](#backups) |
 | 19 | Data Edit/Delete व्यवस्था, screenshot सहित (edit and delete controls) | Screenshots; see [Edit and delete controls](#edit-and-delete-controls) |
 | 20 | User Manual | This wiki |
